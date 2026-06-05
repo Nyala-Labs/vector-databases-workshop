@@ -1,0 +1,322 @@
+[
+  {
+    "id": "p001",
+    "name": "Trail Mug Pro",
+    "description": "Insulated stainless steel travel mug that keeps coffee hot through cold hikes and long commutes.",
+    "category": "Outdoor",
+    "price": 28.0,
+    "rating": 4.8
+  },
+  {
+    "id": "p002",
+    "name": "Summit Daypack",
+    "description": "Lightweight backpack with rain cover, bottle pockets, and padded straps for short outdoor trips.",
+    "category": "Outdoor",
+    "price": 64.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p003",
+    "name": "Camp Lantern Mini",
+    "description": "Rechargeable LED lantern with soft dimming for tents, cabins, patios, and emergency kits.",
+    "category": "Outdoor",
+    "price": 22.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p004",
+    "name": "Pocket Rain Shell",
+    "description": "Packable waterproof jacket for sudden storms while walking, cycling, or traveling.",
+    "category": "Outdoor",
+    "price": 49.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p005",
+    "name": "Frost Bite Cooler",
+    "description": "Compact soft cooler that keeps snacks and drinks chilled for beach days and picnic lunches.",
+    "category": "Outdoor",
+    "price": 39.0,
+    "rating": 4.3
+  },
+  {
+    "id": "p006",
+    "name": "Ceramic Chef Pan",
+    "description": "Nonstick ceramic frying pan for eggs, vegetables, and quick weeknight meals with easy cleanup.",
+    "category": "Kitchen",
+    "price": 35.0,
+    "rating": 4.7
+  },
+  {
+    "id": "p007",
+    "name": "Glass Meal Prep Set",
+    "description": "Stackable glass food containers with leak-resistant lids for leftovers and planned lunches.",
+    "category": "Kitchen",
+    "price": 42.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p008",
+    "name": "Quiet Kettle",
+    "description": "Electric kettle with temperature presets for tea, pour-over coffee, and late-night drinks.",
+    "category": "Kitchen",
+    "price": 58.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p009",
+    "name": "Bamboo Knife Block",
+    "description": "Five-piece kitchen knife set in a compact bamboo block for daily chopping and slicing.",
+    "category": "Kitchen",
+    "price": 72.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p010",
+    "name": "Magnetic Spice Rack",
+    "description": "Wall-mounted metal spice organizer that clears counter space in small kitchens.",
+    "category": "Kitchen",
+    "price": 26.0,
+    "rating": 4.2
+  },
+  {
+    "id": "p011",
+    "name": "Focus Desk Lamp",
+    "description": "Adjustable LED desk lamp with warm and cool modes for reading, studying, and video calls.",
+    "category": "Office",
+    "price": 31.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p012",
+    "name": "Ergo Wrist Rest",
+    "description": "Soft keyboard and mouse wrist support for more comfortable typing during long work sessions.",
+    "category": "Office",
+    "price": 18.0,
+    "rating": 4.3
+  },
+  {
+    "id": "p013",
+    "name": "Cable Calm Kit",
+    "description": "Reusable cable clips, sleeves, and labels for organizing chargers under a desk.",
+    "category": "Office",
+    "price": 16.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p014",
+    "name": "Standing Desk Mat",
+    "description": "Cushioned anti-fatigue floor mat that supports feet while working at a standing desk.",
+    "category": "Office",
+    "price": 37.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p015",
+    "name": "Paperless Notebook",
+    "description": "Reusable notebook pages that wipe clean after scanning notes to a phone or laptop.",
+    "category": "Office",
+    "price": 24.0,
+    "rating": 4.1
+  },
+  {
+    "id": "p016",
+    "name": "Bass Buds Lite",
+    "description": "Wireless earbuds with punchy sound, pocket charging case, and stable fit for commuting.",
+    "category": "Audio",
+    "price": 44.0,
+    "rating": 4.3
+  },
+  {
+    "id": "p017",
+    "name": "QuietRoom Headphones",
+    "description": "Over-ear noise-reducing headphones for focus, flights, shared offices, and studying.",
+    "category": "Audio",
+    "price": 89.0,
+    "rating": 4.7
+  },
+  {
+    "id": "p018",
+    "name": "Clip Speaker Go",
+    "description": "Small Bluetooth speaker with carabiner clip for music at parks, kitchens, and dorm rooms.",
+    "category": "Audio",
+    "price": 33.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p019",
+    "name": "Podcast Mic Basic",
+    "description": "USB microphone for clearer voice recordings, meetings, livestreams, and beginner podcasts.",
+    "category": "Audio",
+    "price": 59.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p020",
+    "name": "Sleep Sound Pebble",
+    "description": "Bedside white-noise speaker with rain, ocean, and fan sounds for calmer sleep.",
+    "category": "Audio",
+    "price": 29.0,
+    "rating": 4.2
+  },
+  {
+    "id": "p021",
+    "name": "Flex Yoga Mat",
+    "description": "Non-slip exercise mat with extra cushioning for stretching, yoga, and floor workouts.",
+    "category": "Fitness",
+    "price": 32.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p022",
+    "name": "Hydro Tracker Bottle",
+    "description": "Large water bottle with time markers that remind you to drink throughout busy days.",
+    "category": "Fitness",
+    "price": 21.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p023",
+    "name": "Stride Band Set",
+    "description": "Resistance bands for home strength training, stretching, travel workouts, and rehab routines.",
+    "category": "Fitness",
+    "price": 19.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p024",
+    "name": "Pulse Jump Rope",
+    "description": "Adjustable speed rope for cardio sessions in small spaces or quick warmups.",
+    "category": "Fitness",
+    "price": 14.0,
+    "rating": 4.2
+  },
+  {
+    "id": "p025",
+    "name": "Core Balance Board",
+    "description": "Wooden wobble board for balance practice, ankle strength, and standing desk movement.",
+    "category": "Fitness",
+    "price": 46.0,
+    "rating": 4.3
+  },
+  {
+    "id": "p026",
+    "name": "Carry Cube Set",
+    "description": "Packing cubes that separate shirts, shoes, and toiletries inside suitcases or backpacks.",
+    "category": "Travel",
+    "price": 27.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p027",
+    "name": "Neck Cloud Pillow",
+    "description": "Compact memory foam travel pillow for more comfortable sleep on airplanes and buses.",
+    "category": "Travel",
+    "price": 25.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p028",
+    "name": "Passport Safe Pouch",
+    "description": "Slim RFID-blocking travel pouch for passports, cards, tickets, and emergency cash.",
+    "category": "Travel",
+    "price": 23.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p029",
+    "name": "Universal Plug Wand",
+    "description": "International power adapter with USB ports for charging phones and tablets abroad.",
+    "category": "Travel",
+    "price": 36.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p030",
+    "name": "Weekender Duffel",
+    "description": "Soft carry-on bag with shoe compartment for overnight trips and gym-to-office days.",
+    "category": "Travel",
+    "price": 67.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p031",
+    "name": "Soft Glow Bulbs",
+    "description": "Dimmable smart bulbs that create warm evening light or bright task lighting at home.",
+    "category": "Home",
+    "price": 34.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p032",
+    "name": "Air Fresh Tower",
+    "description": "Compact air purifier for bedrooms, small apartments, pet odors, and dusty rooms.",
+    "category": "Home",
+    "price": 94.0,
+    "rating": 4.7
+  },
+  {
+    "id": "p033",
+    "name": "Cozy Throw Blanket",
+    "description": "Machine-washable fleece blanket for sofas, chilly movie nights, and guest rooms.",
+    "category": "Home",
+    "price": 30.0,
+    "rating": 4.6
+  },
+  {
+    "id": "p034",
+    "name": "Entryway Shoe Bench",
+    "description": "Small bench with shelves that keeps shoes tidy near the front door.",
+    "category": "Home",
+    "price": 79.0,
+    "rating": 4.3
+  },
+  {
+    "id": "p035",
+    "name": "Plant Minder Sensor",
+    "description": "Soil moisture sensor that reminds you when houseplants need water.",
+    "category": "Home",
+    "price": 20.0,
+    "rating": 4.1
+  },
+  {
+    "id": "p036",
+    "name": "Kids Craft Caddy",
+    "description": "Portable organizer with divided bins for markers, glue, scissors, and art supplies.",
+    "category": "Home",
+    "price": 17.0,
+    "rating": 4.4
+  },
+  {
+    "id": "p037",
+    "name": "Desk Snack Warmer",
+    "description": "Small USB-powered warming plate that keeps tea, coffee, or soup warm while working.",
+    "category": "Office",
+    "price": 20.0,
+    "rating": 4.0
+  },
+  {
+    "id": "p038",
+    "name": "Trail First Aid Roll",
+    "description": "Compact first aid pouch with bandages, wipes, and blister pads for day hikes.",
+    "category": "Outdoor",
+    "price": 19.0,
+    "rating": 4.5
+  },
+  {
+    "id": "p039",
+    "name": "Countertop Herb Pod",
+    "description": "Indoor herb starter kit with planter cups for basil, mint, and cilantro in apartments.",
+    "category": "Kitchen",
+    "price": 41.0,
+    "rating": 4.2
+  },
+  {
+    "id": "p040",
+    "name": "Run Clip Light",
+    "description": "Rechargeable safety light that clips onto clothing for evening runs and walks.",
+    "category": "Fitness",
+    "price": 18.0,
+    "rating": 4.3
+  }
+]
