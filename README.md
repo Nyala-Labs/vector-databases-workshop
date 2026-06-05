@@ -13,12 +13,17 @@ This repo uses a fictional 40-item product catalog in `data/products.json`. The 
 1. Create a virtual environment:
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 ```
 
 2. Activate it.
 
-For Linux bash:
+For PowerShell:
+```PS
+.venv\Scripts\Activate.ps1
+```
+
+For bash:
 
 ```bash
 source .venv/bin/activate
