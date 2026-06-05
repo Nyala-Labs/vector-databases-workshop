@@ -10,14 +10,29 @@ This repo uses a fictional 40-item product catalog in `data/products.json`. The 
 
 ## Setup
 
-1. Create and activate a Python 3.10+ environment.
-2. Install the two dependencies:
+1. Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+2. Activate it.
+
+For Linux bash:
+
+```bash
+source .venv/bin/activate
+```
+
+After activation, your prompt usually shows `(.venv)`.
+
+3. Install the two dependencies inside the active virtual environment:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Run the steps in order:
+4. Run the steps in order:
 
 ```bash
 python steps/01_similarity_metrics.py
